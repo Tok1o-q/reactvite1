@@ -1,0 +1,40 @@
+
+.page-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+.page-container h1, .page-container h2 {
+  color: #023e8a;
+}
+
+.team-grid, .gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.team-card, .gallery-card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-align: center;
+  padding: 10px;
+  transition: transform 0.3s ease;
+}
+
+.team-card:hover, .gallery-card:hover {
+  transform: scale(1.05);
+}
+
+.team-card img, .gallery-card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.timer {
+  font-size: 1.5rem;
+  color: #d00000;
+  font-weight: bold;
+}

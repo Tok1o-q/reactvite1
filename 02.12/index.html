@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Завдання з localStorage</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Завдання з localStorage</h1>
+
+<section>
+    <h2>1. Міні-анкета</h2>
+    <form id="form">
+        <input type="text" id="name" placeholder="Ім’я">
+        <input type="text" id="surname" placeholder="Прізвище">
+        <input type="number" id="age" placeholder="Вік">
+        <input type="text" id="city" placeholder="Місто">
+        <button type="submit">Зберегти</button>
+    </form>
+    <div id="info"></div>
+</section>
+
+<section>
+    <h2>2. Лічильник кліків</h2>
+    <button id="clickBtn">Натисни мене</button>
+    <p>Кількість кліків: <span id="count"></span></p>
+</section>
+
+<section>
+    <h2>3. Корзина товарів</h2>
+    <input type="text" id="product" placeholder="Назва товару">
+    <button id="addProduct">Додати</button>
+    <ul id="cart"></ul>
+</section>
+
+<section>
+    <h2>4. Налаштування шрифту</h2>
+    <select id="fontSize">
+        <option value="16px">16px</option>
+        <option value="20px">20px</option>
+        <option value="24px">24px</option>
+    </select>
+    <select id="fontFamily">
+        <option value="Arial">Arial</option>
+        <option value="Georgia">Georgia</option>
+        <option value="Courier New">Courier New</option>
+    </select>
+    <select id="lineHeight">
+        <option value="1">1</option>
+        <option value="1.5">1.5</option>
+        <option value="2">2</option>
+    </select>
+    <div id="text">Тестовий текст</div>
+</section>
+
+<section>
+    <h2>5. Гра «Вгадай число»</h2>
+    <select id="level">
+        <option value="10">До 10</option>
+        <option value="100">До 100</option>
+        <option value="500">До 500</option>
+    </select>
+    <input type="number" id="guess" placeholder="Введіть число">
+    <button id="check">Перевірити</button>
+    <button id="resetRecord">Скинути рекорд</button>
+    <p id="message"></p>
+    <p>Рекорд: <span id="record"></span></p>
+</section>
+
+<script src="index.js"></script>
+</body>
+</html>

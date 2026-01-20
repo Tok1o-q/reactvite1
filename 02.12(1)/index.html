@@ -1,0 +1,28 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tung Tung Sahuur</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="form-container">
+        <h1>Додати автомобіль</h1>
+        <form id="carForm">
+            <input type="text" id="brand" placeholder="Марка" required>
+            <input type="text" id="model" placeholder="Модель" required>
+            <input type="number" id="year" placeholder="Рік випуску" min="1900" max="2025" required>
+            <input type="text" id="color" placeholder="Колір" required>
+            <input type="url" id="photo" placeholder="URL фото" required>
+            <button type="submit">Додати автомобіль</button>
+        </form>
+        <button id="clearBtn" class="clear">Видалити всі </button>
+    </div>
+
+    <div class="cars-container" id="carsContainer"></div>
+
+    <script src="index.js"></script>
+</body>
+</html>

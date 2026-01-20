@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="header-wrap">
+                <div class="nav">
+                    <img src="/28.11/image/лого школи 1.png" alt="" class="header-logo">
+                    <div class="menu">
+                        <p class="header-link"><a href="" class="header-style">Головна</a></p>
+                        <p class="header-link"><a href="" class="header-style">Про нас</a></p>
+                        <p class="header-link1"><a href="" class="header-style">Математика</a></p>
+                    </div>
+                    <button class="header-btn">Приєднатися</button>
+                </div>
+            </div>
+        </div>
+    </header>
+    <section>
+        <div class="container">
+            <div class="sec1-wrap">
+                <div class="sec1-title">
+                <p class="sec1-text">математика&JavaScript</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="sec2-wrap">
+<div class="grid">
+    <div class="block">
+      <h3>Калькулятор</h3>
+      <input type="number" id="num1">
+      <input type="number" id="num2">
+      <select id="operation">
+        <option value="+">+</option>
+        <option value="-">-</option>
+        <option value="*">*</option>
+        <option value="/">/</option>
+      </select>
+      <button onclick="calculate()">Обчислити</button>
+      <p id="calcResult"></p>
+    </div>
+
+    <div class="block">
+      <h3>Максимальне число</h3>
+      <input type="number" id="max1">
+      <input type="number" id="max2">
+      <button onclick="findMax()">Знайти</button>
+      <p id="maxResult"></p>
+    </div>
+
+    <div class="block">
+      <h3>Секундомір (60 сек)</h3>
+      <p id="timer">60</p>
+      <button onclick="startTimer()">Старт</button>
+      <button onclick="pauseTimer()">Пауза</button>
+      <button onclick="resetTimer()">Рестарт</button>
+    </div>
+    <div class="block">
+      <h3>Вгадай число (1–100)</h3>
+      <input type="number" id="guessInput">
+      <button onclick="checkGuess()">Перевірити</button>
+      <p id="guessResult"></p>
+      <p id="guessAttempts"></p>
+    </div>
+
+
+    <div class="block">
+      <h3>Камінь-Ножиці-Папір</h3>
+      <button onclick="playRPS('камінь')">Камінь</button>
+      <button onclick="playRPS('ножиці')">Ножиці</button>
+      <button onclick="playRPS('папір')">Папір</button>
+      <p id="rpsResult"></p>
+      <p id="rpsScore"></p>
+    </div>
+
+
+    <div class="block">
+      <h3>Генератор кольорів</h3>
+      <button onclick="generateColor()">Згенерувати колір</button>
+      <div id="colorBox" style="width:100%;height:100px;margin-top:10px;"></div>
+      <p id="colorCode"></p>
+    </div>
+  </div>
+  </div>
+    </section>
+    <footer>
+        <div class="footer-wrap">
+            <div class="container">
+                <img src="./image/Group 315.png" alt="">
+            </div>
+        </div>
+    </footer>
+    <script src="./index.js"></script>
+</body>
+
+</html>
